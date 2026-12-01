@@ -26,3 +26,4 @@ Month 6: Final AI Projects
 
 ## 🛠 Projects
 Projects will be added as I progress through my journey.
+ok 
